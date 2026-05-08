@@ -1,0 +1,21 @@
+# Ignore all files and directories by default
+*
+
+# Allow directories to be traversed recursively
+!*/
+
+# Do not ignore "part" files in any directory
+!**/*.[0-9][0-9][0-9]
+!**/*.part*
+!**/*.r[0-9][0-9]
+!**/*.s[0-9][0-9]
+
+# Explicitly include the claude-code-main directory and all its contents
+claude-code-main/**
+
+# Keep these specifically ignored
+.bun/
+Backup/
+
+# Do not ignore this .gitignore file
+!.gitignore
